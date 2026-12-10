@@ -33,3 +33,8 @@ void initializeBoard() {
         }
     }
 }
+
+//Place a ship on the board
+void placeShip(int row, int col) {
+    board[row][col] = 'S';
+}
