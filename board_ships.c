@@ -53,6 +53,9 @@ void displayBoard() {
 //Check if ship can be placed
 int canPlaceShip(int row, int col, int size, int horizontal) {
     int i;
+    if (row < 0 || col < 0) {
+        return 0;
+    }
 
     for (i = 0; i < size; i++) {
         int r = row + (horizontal ? 0 : i);
@@ -62,6 +65,19 @@ int canPlaceShip(int row, int col, int size, int horizontal) {
             return 0;
         }
     }
-    
+
     return 1;
+}
+
+void placeShipDirection(int row, int col, int size, int horizontal) {
+    int i;
+    if (canPlaceShip(row, col, size, horizontal)) {
+        for (i = 0; i < size; i++) {
+            int r = row + (horizontal ? 0 : i);
+            int c = col + (horizontal ? i : 0);
+
+            board[r][c] = 'S';
+
+        }
+    }
 }
