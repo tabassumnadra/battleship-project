@@ -3,17 +3,12 @@
 #include <time.h>
 #include <ctype.h>
 
-#define SIZE 10
-#define TOTAL_SHIPS 5
+#include "battleship.h"
 
-// Structure for ship information
-struct Ship {
-    char name[20];
-    int size;
-};
+
 
 // Define five ships
-struct Ship ships[TOTAL_SHIPS] = {
+struct Ship ships[SHIPS] = {
     {"Carrier", 5},
     {"Battleship", 4},
     {"Cruiser", 3},
@@ -98,7 +93,7 @@ void manualPlacement() {
     int i, row, col, horizontal;
     char rowLetter, direction;
 
-    for (i = 0; i < TOTAL_SHIPS; i++) {
+    for (i = 0; i < SHIPS; i++) {
 
         printf("\nPlace your %s (size %d)\n",
                ships[i].name, ships[i].size);
@@ -148,7 +143,7 @@ void randomPlacement() {
 
     srand((unsigned int)time(NULL));
 
-    for (i = 0; i < TOTAL_SHIPS; i++) {
+    for (i = 0; i < SHIPS; i++) {
         attempts = 0;
 
         while (attempts < 1000) {
