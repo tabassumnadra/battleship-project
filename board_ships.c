@@ -49,3 +49,19 @@ void displayBoard() {
         printf("\n");
     }
 }
+
+//Check if ship can be placed
+int canPlaceShip(int row, int col, int size, int horizontal) {
+    int i;
+
+    for (i = 0; i < size; i++) {
+        int r = row + (horizontal ? 0 : i);
+        int c = col + (horizontal ? i : 0);
+
+        if (r >= SIZE || c >= SIZE || board[r][c] != '~') {
+            return 0;
+        }
+    }
+    
+    return 1;
+}
