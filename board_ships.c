@@ -42,7 +42,11 @@ void placeShip(int row, int col) {
 //Display the game board
 void displayBoard() {
     int i, j;
+    printf("   1 2 3 4 5 6 7 8 9 10\n");
+
     for (i = 0; i < SIZE; i++) {
+        printf("%c ", 'A' + i);
+        
         for(j = 0; j < SIZE; j++) {
             printf("%C ",board[i][j]);
         }
