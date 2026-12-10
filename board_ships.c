@@ -21,3 +21,15 @@ struct Ship ships[TOTAL_SHIPS] =
     {"Submarine", 3},
     {"Destroyer", 2}
 };
+//Create the 10x10 game board
+char board [SIZE][SIZE];
+
+//Initialize every cell with water 
+void initializeBoard() {
+    int i, j;
+    for (i=0; i < SIZE; i++) {
+        for (j = 0; j < SIZE; j++ ) {
+            board[i][j] = '~';
+        }
+    }
+}
