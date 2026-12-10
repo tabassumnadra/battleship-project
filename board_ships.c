@@ -57,8 +57,9 @@ int canPlaceShip(int row, int col, int size, int horizontal) {
     int i;
 
     if (row < 0 || col < 0 ||
-        row >= SIZE || col >= SIZE ||
-        size <= 0 || size > SIZE) {
+    row >= SIZE || col >= SIZE ||
+    size <= 0 || size > SIZE ||
+    (horizontal != 0 && horizontal != 1)) {
         return 0;
     }
 
