@@ -14,4 +14,18 @@
 #define MEDIUM 2
 #define HARD 3
 
+// Computer attack functions
+int isValidTarget(char board[SIZE][SIZE], int row, int col);
+
+void easyAttack(char board[SIZE][SIZE], int *row, int *col);
+
+int findTarget(char board[SIZE][SIZE], int *row, int *col);
+
+void mediumAttack(char board[SIZE][SIZE], int *row, int *col);
+
+void hardAttack(char board[SIZE][SIZE], int *row, int *col);
+
+void computerTurn(char board[SIZE][SIZE], int difficulty,
+                  int *row, int *col);
+
 #endif
