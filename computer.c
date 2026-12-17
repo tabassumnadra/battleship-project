@@ -22,3 +22,14 @@ int isValidTarget(char board[SIZE][SIZE], int row, int col)
 
     return 1;
 }
+
+void easyAttack(char board[SIZE][SIZE], int *row, int *col)
+{
+    do
+    {
+        *row = rand() % SIZE;
+        *col = rand() % SIZE;
+
+    } while (isValidTarget(board, *row, *col) == 0);
+}
+
