@@ -14,6 +14,38 @@
 #define MEDIUM 2
 #define HARD 3
 
+// Ship information
+struct Ship {
+    char name[20];
+    int size;
+};
+
+// Shared variables
+extern struct Ship ships[SHIPS];
+
+// Board functions
+void initializeBoard(char board[SIZE][SIZE],
+                     int id[SIZE][SIZE]);
+
+void displayBoard(char board[SIZE][SIZE], int hideShips);
+
+// Ship placement functions
+int canPlaceShip(char board[SIZE][SIZE],
+                 int row, int col, int size, int horizontal);
+
+int placeShipDirection(char board[SIZE][SIZE],
+                       int id[SIZE][SIZE],
+                       int row, int col, int shipNo, int horizontal);
+
+int manualPlacement(char board[SIZE][SIZE],
+                     int id[SIZE][SIZE]);
+
+int randomPlacement(char board[SIZE][SIZE],
+                     int id[SIZE][SIZE]);
+
+int isShipSunk(char board[SIZE][SIZE],
+               int id[SIZE][SIZE], int shipNo);
+
 // Computer attack functions
 int isValidTarget(char board[SIZE][SIZE], int row, int col);
 
