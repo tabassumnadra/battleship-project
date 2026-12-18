@@ -1,4 +1,3 @@
-
 #ifndef BATTLESHIP_H
 #define BATTLESHIP_H
 
@@ -23,23 +22,39 @@ struct Ship {
 
 // Shared variables
 extern struct Ship ships[SHIPS];
-extern char board[SIZE][SIZE];
 
 // Board functions
-void initializeBoard(void);
-void displayBoard(void);
+void initializeBoard(char board[SIZE][SIZE],
+                     int id[SIZE][SIZE]);
+
+void displayBoard(char board[SIZE][SIZE], int hideShips);
 
 // Ship placement functions
-int canPlaceShip(int row, int col, int size, int horizontal);
-int placeShipDirection(int row, int col, int size, int horizontal);
-void manualPlacement(void);
-void randomPlacement(void);
+int canPlaceShip(char board[SIZE][SIZE],
+                 int row, int col, int size, int horizontal);
+
+int placeShipDirection(char board[SIZE][SIZE],
+                       int id[SIZE][SIZE],
+                       int row, int col, int shipNo, int horizontal);
+
+int manualPlacement(char board[SIZE][SIZE],
+                     int id[SIZE][SIZE]);
+
+int randomPlacement(char board[SIZE][SIZE],
+                     int id[SIZE][SIZE]);
+
+int isShipSunk(char board[SIZE][SIZE],
+               int id[SIZE][SIZE], int shipNo);
 
 // Computer attack functions
 int isValidTarget(char board[SIZE][SIZE], int row, int col);
+
 void easyAttack(char board[SIZE][SIZE], int *row, int *col);
+
 int findTarget(char board[SIZE][SIZE], int *row, int *col);
+
 void mediumAttack(char board[SIZE][SIZE], int *row, int *col);
+
 void hardAttack(char board[SIZE][SIZE], int *row, int *col);
 
 void computerTurn(char board[SIZE][SIZE], int difficulty,
