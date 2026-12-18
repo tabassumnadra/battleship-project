@@ -13,8 +13,32 @@
 #define EASY 1
 #define MEDIUM 2
 #define HARD 3
+struct Ship
+{
+    char name[20];
+    int size;
+};
 
 // Computer attack functions
+// Board functions
+void initializeBoard(char board[SIZE][SIZE], int id[SIZE][SIZE]);
+
+void displayBoard(char board[SIZE][SIZE], int hideShips);
+
+int canPlaceShip(char board[SIZE][SIZE],
+                 int row, int col, int size, int horizontal);
+
+int placeShipDirection(char board[SIZE][SIZE],
+                       int id[SIZE][SIZE],
+                       int row, int col, int shipNo, int horizontal);
+
+int manualPlacement(char board[SIZE][SIZE], int id[SIZE][SIZE]);
+
+int randomPlacement(char board[SIZE][SIZE], int id[SIZE][SIZE]);
+
+int isShipSunk(char board[SIZE][SIZE],
+               int id[SIZE][SIZE], int shipNo);
+
 int isValidTarget(char board[SIZE][SIZE], int row, int col);
 
 void easyAttack(char board[SIZE][SIZE], int *row, int *col);
