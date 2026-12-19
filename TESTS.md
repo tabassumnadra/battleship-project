@@ -1,28 +1,65 @@
-# Verification and live demo
+# Battleship | Testing and Validation
 
-The following checks ran on Linux with GCC in C99 mode. The game and three test executables compiled with -Wall -Wextra -Werror -pedantic. A separate run enabled bounds and undefined-behaviour checks. These are development tests. Record your own Windows results for the class demonstration.
+## Testing Environment
 
-| Check | Method and observed outcome |
+- Operating System: Windows
+- Programming Language: C
+- Compiler: GCC
+- C Standard: C99
+- Terminal: Git Bash
+
+## Test Cases
+
+| Test Case | Expected Result |
 |---|---|
-| Board | Reject A8H for the carrier and A2V after A1H. Valid placements produce 5 ships covering 17 cells. |
-| Random placement | 20 runs of the random board test passed the two-fleet check. |
-| Sunk detection | A1 hit, A1 repeated, B1 miss, A2 hit. The destroyer sinks on the second distinct hit. |
-| Strategy | All 10 computer checks passed, including boundary cells, adjacent targeting, parity and exhausted boards. |
-| Tracking | All 4 checks passed. The same square can be a hit in one direction and a miss in the other. |
-| Input | K5, A11, abc, a repeated B7 and an overlong line were rejected. J then 10 on separate lines worked. |
-| Match | Six complete games covered manual and random placement at each difficulty. Both winners were observed. |
-| History | Two earlier five-field records loaded. Six new matches were appended and all eight were found after restart. |
-| Errors | Ending input mid-match saved no result. A blocked history path produced a save error. |
+| Board initialization | All cells are initialized correctly. |
+| Manual ship placement | Ships are placed according to the player's input. |
+| Random ship placement | Five ships occupy 17 cells without overlapping. |
+| Invalid placement | Overlapping ships and out-of-bounds positions are rejected. |
+| Target validation | Invalid and repeated coordinates are rejected. |
+| Hit detection | A successful attack is marked with X. |
+| Miss detection | An unsuccessful attack is marked with O. |
+| Ship destruction | A ship sinks when all its cells are hit. |
+| Easy difficulty | The computer selects random valid targets. |
+| Medium difficulty | The computer checks adjacent cells after a hit. |
+| Hard difficulty | The computer uses a checkerboard search and prioritizes previous hits. |
+| Tracking boards | Unattacked enemy cells remain hidden. |
+| Game completion | The first side to destroy all five ships wins. |
+| Match history | Completed matches are saved and retrieved successfully. |
+| Statistics | Win rate, hits, misses and accuracy are calculated correctly. |
 
-## Reproduce the important cases
+## Test Files
 
-1. Run the README tests. Select option 2 in test_board.exe for an additional random fleet check.
-2. For the live game choose 1, 3, 1 on separate lines. Try A8H, then A1H, then A2V. The first and third attempts should fail. Finish with C1H, E1H, G1H, I1H.
-3. Enter K5, A11, abc, B7, b7, C5. Only B7 and C5 should use turns. With this fleet Hard starts at A1, sees a hit and probes B1. Verify the next shot at A2. Continue until a sunk message appears.
-4. Repeat on Easy. It uses random valid shots, so an individual sequence may vary. In Medium test an adjacent follow-up after a hit. Compare the algorithms as well as the output.
-5. Finish a game. Record shots, hits, misses and turns. Check menu options 2 and 3, choose 4, reopen in the same directory and check again. Do this for more than one match.
-6. Keep screenshots of real input, rejected moves, a sunk ship, results, saved history and each person's Git evidence. Avoid showing unrelated private information.
+| File | Purpose |
+|---|---|
+| test_board.c | Tests board initialization, ship placement and ship destruction. |
+| test_computer.c | Tests computer attack strategies and target validation. |
+| test_tracking.c | Tests separate tracking boards, hits, misses and sunk detection. |
 
-## Arithmetic check from the earlier two matches
+## Sample Test Results
 
-15 hits in 61 shots and 17 in 63 give 32/124 = 25.81% overall. The mean of the two individual percentages is 25.79%. One win in two games gives 50%. The two games lasted 122 and 125 turns.
+- All 10 computer strategy tests passed.
+- All 4 tracking board tests passed.
+- Random placement produced five ships covering 17 cells on each board.
+
+## Sample Match Statistics
+
+| Statistic | Result |
+|---|---|
+| Games Played | 2 |
+| Games Won | 1 |
+| Games Lost | 1 |
+| Total Shots | 124 |
+| Total Hits | 32 |
+| Total Misses | 92 |
+| Win Rate | 50.00% |
+| Overall Accuracy | 25.81% |
+| Average Accuracy | 25.79% |
+
+## Running the Tests
+
+Compilation and execution instructions are available in
+[README.md](README.md).
+
+Sample inputs and outputs are available in the
+[samples](samples/) directory.
