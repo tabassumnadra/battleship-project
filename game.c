@@ -125,14 +125,23 @@ void playGame(int difficulty)
     if (hits == TOTAL)
     {
         printf("\nCongratulations! You Won!\n");
-        updateStatistics(1, shots, hits);
+       updateStatistics(1, shots, hits,
+                 difficulty, shots * 2 - 1);
     }
     else
     {
         printf("\nComputer Won! Better luck next time.\n");
-        updateStatistics(0, shots, hits);
+       updateStatistics(0, shots, hits,
+                 difficulty, shots * 2);
     }
 
     printf("\nYour total shots: %d\n", shots);
     printf("Your total hits: %d\n", hits);
+printf("Your total misses: %d\n", shots - hits);
+
+if (shots > 0)
+{
+    printf("Your accuracy: %.2f%%\n",
+           (double)hits / shots * 100);
+}
 }

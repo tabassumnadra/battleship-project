@@ -74,8 +74,12 @@ void computerTurn(char board[SIZE][SIZE],
 void playGame(int difficulty);
 
 // Statistics functions
-void updateStatistics(int won, int shots, int hits);
+void loadStatistics(void);
+
+void updateStatistics(int won, int shots, int hits,
+                      int difficulty, int turns);
 
 void displayStatistics(void);
 
+void displayHistory(void);
 #endif
