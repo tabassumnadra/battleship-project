@@ -19,6 +19,10 @@ struct Ship
     int size;
 };
 
+  void playGame(int difficulty);
+  void updateStatistics(int won, int shots, int hits);
+  void displayStatistics(void);
+
 // Computer attack functions
 // Board functions
 void initializeBoard(char board[SIZE][SIZE], int id[SIZE][SIZE]);
