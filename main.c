@@ -1,60 +1,70 @@
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
 #include "battleship.h"
 
-int main(void)
+int main()
 {
-char playerBoard[SIZE][SIZE];
-char computerBoard[SIZE][SIZE];
+    int choice;
+    int difficulty;
 
-int playerId[SIZE][SIZE];
-int computerId[SIZE][SIZE];
+    srand(time(NULL));
 
-int choice;
-
-srand((unsigned int)time(NULL));
-
-printf("1. Manual Ship Placement\n");
-printf("2. Random Ship Placement\n");
-printf("Choose an option: ");
-
-scanf("%d", &choice);
-
-if (choice == 1)
-{
-    if (!manualPlacement(playerBoard, playerId))
+    do
     {
-        printf("Player placement failed!\n");
-        return 1;
-    }
-}
-else if (choice == 2)
-{
-    if (!randomPlacement(playerBoard, playerId))
-    {
-        printf("Player placement failed!\n");
-        return 1;
-    }
-}
-else
-{
-    printf("Invalid choice!\n");
-    return 1;
-}
+        printf("\n================================\n");
+        printf("       BATTLESHIP GAME\n");
+        printf("================================\n");
 
-if (!randomPlacement(computerBoard, computerId))
-{
-    printf("Computer placement failed!\n");
-    return 1;
-}
+        printf("1. Start New Game\n");
+        printf("2. View Statistics\n");
+        printf("3. Exit Game\n");
 
-printf("\nYour Board:\n");
-displayBoard(playerBoard, 0);
+        printf("\nEnter your choice: ");
+        scanf("%d", &choice);
 
-printf("\nComputer Board:\n");
-displayBoard(computerBoard, 1);
+        switch(choice)
+        {
+            case 1:
 
-return 0;
+                printf("\nSelect Difficulty:\n");
+                printf("1. Easy\n");
+                printf("2. Medium\n");
+                printf("3. Hard\n");
 
+                printf("Enter difficulty: ");
+                scanf("%d", &difficulty);
+
+                if(difficulty == EASY ||
+                   difficulty == MEDIUM ||
+                   difficulty == HARD)
+                {
+                    playGame(difficulty);
+                }
+                else
+                {
+                    printf("\nInvalid Difficulty!\n");
+                }
+
+                break;
+
+            case 2:
+
+                displayStatistics();
+                break;
+
+            case 3:
+
+                printf("\nThank you for playing!\n");
+                break;
+
+            default:
+
+                printf("\nInvalid Choice!\n");
+        }
+
+    } while(choice != 3);
+
+    return 0;
 }
