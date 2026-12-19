@@ -64,6 +64,15 @@ gcc -std=c99 -Wall -Wextra test_tracking.c game.c board_ships.c computer.c stats
 
 Compare the results with samples/. Redirected input does not echo typed values. The menu sample assumes no prior matches. Test programs do not write history. See TESTS.md for validation and demonstration cases.
 
-## Collaboration and assistance
+## Team Members
 
-See TEAM.md for the agreed roles. ChatGPT assisted with test code, input validation, merging game logic, the separate tracking grids, enum and structure changes, history handling, testing and documentation. Review these changes and obtain instructor approval for external code before submission. No external graphics or testing libraries are required.
+- Nadiya Tabassum Nadra (26302019)
+- Sohana Shatraj (26302007)
+- Ayesha Nur Sahira (26302002)
+
+Individual contributions are listed in [TEAM.md](TEAM.md).
+
+## Acknowledgements
+
+ChatGPT was used to assist with code development, debugging,
+testing, and project documentation.
