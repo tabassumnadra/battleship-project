@@ -1,10 +1,8 @@
-#include <stdio.h>
 #include <stdlib.h>
-#include <time.h>
 #include "battleship.h"
 
-// Check if the target is valid
-int isValidTarget(char board[SIZE][SIZE], int row, int col)
+// During a match the computer sees only its own tracking grid.
+int isValidTarget(enum CellState board[SIZE][SIZE], int row, int col)
 {
     if (row < 0 || row >= SIZE)
     {
@@ -22,7 +20,7 @@ int isValidTarget(char board[SIZE][SIZE], int row, int col)
 }
 
 // Easy difficulty
-void easyAttack(char board[SIZE][SIZE], int *row, int *col)
+void easyAttack(enum CellState board[SIZE][SIZE], int *row, int *col)
 {
     int i, j, available = 0;
     for (i = 0; i < SIZE; i++)
@@ -50,7 +48,7 @@ void easyAttack(char board[SIZE][SIZE], int *row, int *col)
 }
 
 // Find a target near a previous hit
-int findTarget(char board[SIZE][SIZE], int *row, int *col)
+int findTarget(enum CellState board[SIZE][SIZE], int *row, int *col)
 {
     int i, j;
     for (i = 0; i < SIZE; i++)
@@ -95,7 +93,7 @@ int findTarget(char board[SIZE][SIZE], int *row, int *col)
 }
 
 // Medium difficulty
-void mediumAttack(char board[SIZE][SIZE], int *row, int *col)
+void mediumAttack(enum CellState board[SIZE][SIZE], int *row, int *col)
 {
     if (findTarget(board, row, col) == 0)
     {
@@ -104,7 +102,7 @@ void mediumAttack(char board[SIZE][SIZE], int *row, int *col)
 }
 
 // Hard difficulty
-void hardAttack(char board[SIZE][SIZE], int *row, int *col)
+void hardAttack(enum CellState board[SIZE][SIZE], int *row, int *col)
 {
     int i, j;
     // Search near a previous hit
@@ -134,7 +132,7 @@ void hardAttack(char board[SIZE][SIZE], int *row, int *col)
 }
 
 // Select computer attack based on difficulty
-void computerTurn(char board[SIZE][SIZE], int difficulty,
+void computerTurn(enum CellState board[SIZE][SIZE], int difficulty,
                   int *row, int *col)
 {
     if (difficulty == EASY)

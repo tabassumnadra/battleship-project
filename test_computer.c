@@ -20,11 +20,10 @@ void showResult(int passed)
 // After a hit at A1 and a miss at B1, only A2 is left beside A1.
 int testCorner(int difficulty)
 {
-    char board[SIZE][SIZE];
-    int id[SIZE][SIZE];
+    enum CellState board[SIZE][SIZE];
     int row = -1, col = -1;
 
-    initializeBoard(board, id);
+    initializeTracking(board);
     board[0][0] = HIT;   // A1
     board[1][0] = MISS;  // B1
 
@@ -39,11 +38,10 @@ int testCorner(int difficulty)
 // On an empty 10 x 10 board, 50 cells have an even row + column.
 int testPattern(void)
 {
-    char board[SIZE][SIZE];
-    int id[SIZE][SIZE];
+    enum CellState board[SIZE][SIZE];
     int row = -1, col = -1, i;
 
-    initializeBoard(board, id);
+    initializeTracking(board);
 
     for (i = 0; i < 50; i++)
     {
@@ -55,7 +53,7 @@ int testPattern(void)
         if ((row + col) % 2 != 0)
             return 0;
 
-        if (board[row][col] != WATER)
+        if (board[row][col] != UNKNOWN)
             return 0;
 
         board[row][col] = MISS;
@@ -66,11 +64,13 @@ int testPattern(void)
 // Use the same five ships for Easy, Medium and Hard.
 int testAllCells(int difficulty)
 {
-    char board[SIZE][SIZE];
+    enum CellState board[SIZE][SIZE];
+    enum CellState tracking[SIZE][SIZE];
     int id[SIZE][SIZE];
     int row = -1, col = -1, i, placed;
     int hits = 0;
 
+    initializeTracking(tracking);
     initializeBoard(board, id);
 
     // Place ships across rows A, C, E, G and I, starting at column 1.
@@ -84,26 +84,26 @@ int testAllCells(int difficulty)
     // Keep testing after 17 hits so we can check all 100 cells.
     for (i = 0; i < SIZE * SIZE; i++)
     {
-        computerTurn(board, difficulty, &row, &col);
+        computerTurn(tracking, difficulty, &row, &col);
 
         // Check the position before reading the array.
         if (row < 0 || row >= SIZE || col < 0 || col >= SIZE)
             return 0;
 
-        if (board[row][col] == HIT || board[row][col] == MISS)
+        if (tracking[row][col] != UNKNOWN)
             return 0;
 
         if (board[row][col] == SHIP)
         {
-            board[row][col] = HIT;
+            tracking[row][col] = HIT;
             hits++;
         }
         else
-            board[row][col] = MISS;
+            tracking[row][col] = MISS;
     }
 
     // With no cells left, the computer should give (-1, -1).
-    computerTurn(board, difficulty, &row, &col);
+    computerTurn(tracking, difficulty, &row, &col);
 
     if (hits == TOTAL && row == -1 && col == -1)
         return 1;
@@ -113,7 +113,7 @@ int testAllCells(int difficulty)
 
 int main(void)
 {
-    char board[SIZE][SIZE];
+    enum CellState board[SIZE][SIZE];
     int id[SIZE][SIZE];
     int row = 0, col = 0;
     int passed;

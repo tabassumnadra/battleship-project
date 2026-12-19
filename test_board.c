@@ -6,7 +6,7 @@
 #include "battleship.h"
 
 // Check the length of every ship, including both length-3 ships.
-int checkFleet(char board[SIZE][SIZE], int id[SIZE][SIZE])
+int checkFleet(enum CellState board[SIZE][SIZE], int id[SIZE][SIZE])
 {
     int count[SHIPS] = {0};
     int i, j, number;
@@ -32,7 +32,7 @@ int checkFleet(char board[SIZE][SIZE], int id[SIZE][SIZE])
 }
 
 // Example for Sahira. Call this logic only once for each valid shot.
-void testShot(char board[SIZE][SIZE], int id[SIZE][SIZE], int row, int col)
+void testShot(enum CellState board[SIZE][SIZE], int id[SIZE][SIZE], int row, int col)
 {
     int shipNo;
     if (row < 0 || row >= SIZE || col < 0 || col >= SIZE)
@@ -61,7 +61,7 @@ void testShot(char board[SIZE][SIZE], int id[SIZE][SIZE], int row, int col)
 
 int main(void)
 {
-    char playerBoard[SIZE][SIZE], computerBoard[SIZE][SIZE];
+    enum CellState playerBoard[SIZE][SIZE], computerBoard[SIZE][SIZE];
     int playerId[SIZE][SIZE], computerId[SIZE][SIZE];
     int success;
     char choice[20];
