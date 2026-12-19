@@ -1,0 +1,8 @@
+PASS - A1 is hidden before the first shot.
+Hit!
+PASS - A hit changes only the correct two grids.
+Miss!
+PASS - The same coordinate can have different results on each side.
+Hit!
+Ship sunk! Destroyer destroyed.
+PASS - Both destroyer cells were hit.

@@ -1,0 +1,113 @@
+1. Manual placement
+2. Random placement
+3. Check hit, miss and sunk
+
+Place your Carrier (size 5)
+Enter row (A-J), column (1-10), direction (H/V): Cannot place ship there. Try another position.
+Enter row (A-J), column (1-10), direction (H/V): Invalid position or direction. Try again.
+Enter row (A-J), column (1-10), direction (H/V): Invalid input. Example: A 1 H.
+Enter row (A-J), column (1-10), direction (H/V):     1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | S S S S S ~ ~ ~ ~ ~ |
+B | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+
+
+Place your Battleship (size 4)
+Enter row (A-J), column (1-10), direction (H/V): Cannot place ship there. Try another position.
+Enter row (A-J), column (1-10), direction (H/V):     1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | S S S S S ~ ~ ~ ~ ~ |
+B | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | S S S S ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+
+
+Place your Cruiser (size 3)
+Enter row (A-J), column (1-10), direction (H/V):     1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | S S S S S ~ ~ ~ ~ ~ |
+B | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | S S S S ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | S S S ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+
+
+Place your Submarine (size 3)
+Enter row (A-J), column (1-10), direction (H/V):     1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | S S S S S ~ ~ ~ ~ ~ |
+B | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | S S S S ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | S S S ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | S S S ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+
+
+Place your Destroyer (size 2)
+Enter row (A-J), column (1-10), direction (H/V):     1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | S S S S S ~ ~ ~ ~ ~ |
+B | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | S S S S ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | S S S ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | S S S ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | S S ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+
+
+Random ship placement completed!
+Both fleets passed. Each has 5 ships and 17 ship cells.
+Your board
+    1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | S S S S S ~ ~ ~ ~ ~ |
+B | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | S S S S ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | S S S ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | S S S ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | S S ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+
+Computer board (ships hidden)
+    1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+B | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+

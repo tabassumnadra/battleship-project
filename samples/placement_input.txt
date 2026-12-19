@@ -1,0 +1,10 @@
+1
+A 8 H
+K1H
+A 1 H extra
+A 1 H
+A 2 V
+C 1 H
+E 1 H
+G 1 H
+I 1 H

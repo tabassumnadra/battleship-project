@@ -1,0 +1,12 @@
+1. Reject positions outside the board: PASS
+2. Reject old hits and misses: PASS
+3. Accept a fresh ship or water cell: PASS
+4. Reject invalid difficulty: PASS
+5. Medium chooses A2: PASS
+6. Hard chooses A2: PASS
+7. Hard checkerboard pattern: PASS
+8. Easy checks all 100 cells: PASS
+9. Medium checks all 100 cells: PASS
+10. Hard checks all 100 cells: PASS
+
+Failures: 0

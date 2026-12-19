@@ -1,0 +1,21 @@
+1. Manual placement
+2. Random placement
+3. Check hit, miss and sunk
+Hit!
+Already attacked.
+Miss!
+Hit!
+Destroyer sunk!
+    1 2 3 4 5 6 7 8 9 10
+  +---------------------+
+A | X X ~ ~ ~ ~ ~ ~ ~ ~ |
+B | O ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+C | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+D | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+E | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+F | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+G | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+H | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+I | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+J | ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ |
+  +---------------------+

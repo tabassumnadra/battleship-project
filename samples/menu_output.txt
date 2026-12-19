@@ -1,0 +1,62 @@
+
+================================
+         BATTLESHIP GAME
+        HUMAN VS COMPUTER
+================================
+1. Start New Game
+2. View Statistics
+3. View Match History
+4. Exit Game
+
+Enter your choice:
+Invalid choice! Try again.
+
+================================
+         BATTLESHIP GAME
+        HUMAN VS COMPUTER
+================================
+1. Start New Game
+2. View Statistics
+3. View Match History
+4. Exit Game
+
+Enter your choice:
+================================
+        GAME STATISTICS
+================================
+Games Played     : 0
+Games Won        : 0
+Games Lost       : 0
+Total Shots      : 0
+Total Hits       : 0
+Win Rate         : 0.00%
+Overall Accuracy : 0.00%
+Average Accuracy : 0.00%
+================================
+
+================================
+         BATTLESHIP GAME
+        HUMAN VS COMPUTER
+================================
+1. Start New Game
+2. View Statistics
+3. View Match History
+4. Exit Game
+
+Enter your choice:
+================================
+         MATCH HISTORY
+================================
+No match history available.
+
+================================
+         BATTLESHIP GAME
+        HUMAN VS COMPUTER
+================================
+1. Start New Game
+2. View Statistics
+3. View Match History
+4. Exit Game
+
+Enter your choice:
+Thank you for playing!
